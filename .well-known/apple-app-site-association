@@ -8,6 +8,12 @@
         "components": [
           {
             "/": "/outfit/*"
+          },
+          {
+            "/": "/contest/*"
+          },
+          {
+            "/": "/user/*"
           }
         ]
       }
